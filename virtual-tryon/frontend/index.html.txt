@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Try-On</title>
+</head>
+<body>
+
+<h1>👗 AI Try-On</h1>
+<p>Your app is starting...</p>
+
+</body>
+</html>
